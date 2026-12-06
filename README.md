@@ -1,3 +1,21 @@
+                                         (U!                                
+                                      'C0QQQQ:                              
+                           iC\`rQQn` \00Y,'uQ0f ^cQQu^_C>                   
+                          `QQ`    (}UQQ]     100C)Y'    LQ"                  
+                 \QQ0Q0Qji,|U!     xQQ+       ~QQv'     f(}nQQQQQ0Qn         
+                  QQQ[+/uJQQQQrl  ;QQn         \QQ+  luQ00Lct_>ljQQ1         
+                  j0Qc       <vQQX)QQ~         .QQ\YQ0/^       -QQC          
+                ^_)r~jQQ1         ~<QQl        L0-l          +LQY~f1]:      
+            xx(U}!"    tQQj          f0~       Qc`          t00c,II;I<xvn   
+             xlCL+      ^XQC<        .Yj      [L;         <C0Ul      'xC   
+              ?QQx`,|cYc_jQQ)         -<     if         /QQf!cCXn?`iCQv.    
+            i(zCQQQ)`      '|LLr'       I    _`      ,uQC+        ;c0QQUu}!    
+            ,UQQQQ/                 {xv-          +/}:               )Q0QQQ
+               ]QQ0Q0\'                 +      :,                `/Q0QQQt     
+                   :/JLLQQQQQQLLCv_                ;\JPPPPPPXSPPPCX(I           
+                                                                    
+                                                                    
+                                                                                                     
 # About Me
 <p>⚡ currently : 3rd year student @EPITA, 1st year of engineering school</p>
 <p>📍 based in Strasbourg </p>
