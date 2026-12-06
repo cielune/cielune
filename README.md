@@ -18,7 +18,7 @@
                                                                                                      
 # About Me
 <p>⚡ currently : 3rd year student @EPITA, 1st year of engineering school</p>
-<p>📍 based in Strasbourg </p>
+<p>📍 based in Strasbourg, FR </p>
 
 
 
@@ -30,7 +30,7 @@ I'm currently working on multiple projects :
 
 &nbsp;
 # 🛠 Skills
-- Technical : C, C#, Python, Octave, Ocaml, Matlab, HTML, CSS.
+- Technical : C, C#, Python, Octave, Ocaml, Matlab, HTML, CSS, PostgreSQL, Bash.
 
 &nbsp;
 # 🌱 Currently learning
